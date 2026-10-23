@@ -1,4 +1,16 @@
----
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=1f3fff&height=180&section=header&text=Research.%20Design.%20Build.&fontSize=46&fontColor=ffffff&fontAlignY=42&desc=Lovekesh%20Anand%20%C2%B7%20Backend%20Engineer%20%C2%B7%20AI%20Infrastructure&descSize=16&descAlignY=68" alt="Research. Design. Build." />
+</p>
+
+<p align="center">
+  <a href="https://lovekesh-builds.vercel.app"><img src="https://img.shields.io/badge/Portfolio-lovekesh--builds.vercel.app-1f3fff?style=flat-square" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/lovekesh-anand-443138318/"><img src="https://img.shields.io/badge/LinkedIn-Lovekesh%20Anand-0b1130?style=flat-square&logo=linkedin" alt="LinkedIn" /></a>
+  <a href="https://x.com/LovekeshAnand07"><img src="https://img.shields.io/badge/X-@LovekeshAnand07-0b1130?style=flat-square&logo=x" alt="X" /></a>
+  <a href="https://medium.com/@lovekeshanand6"><img src="https://img.shields.io/badge/Medium-@lovekeshanand6-0b1130?style=flat-square&logo=medium" alt="Medium" /></a>
+  <a href="mailto:lovekeshanand6@gmail.com"><img src="https://img.shields.io/badge/Email-lovekeshanand6%40gmail.com-1f3fff?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+<hr />
 
 ### 👋 Hi, I'm Lovekesh
 
@@ -10,12 +22,12 @@ Lately: **AI infrastructure**, meaning local inference, LLM memory and agent pip
 - 🎓 B.Tech CSE, MDU, Class of 2027
 - 📫 **Open to backend and AI infrastructure roles.** I reply within a day.
 
----
+<hr />
 
 ### 🧩 Selected systems
 
 | Project | What it is | Result |
-|---|---|---|
+|:--|:--|:--|
 | [**Kairos**](https://github.com/LovekeshAnand/Kairos) | Agency ops engine: WhatsApp, Gmail and Meet → LLM router → Notion approval → executors | 🥇 **1st, Automate India @ Microsoft.** Built in 8 hours |
 | [**Nyxen Memory**](https://github.com/LovekeshAnand/Nyxen-Memory) | LLM memory: conversations become a knowledge graph, and facts are injected into attention as KV-cache | Recalls hours-old decisions with **zero extra prompt tokens** |
 | [**Epsilon IDE**](https://github.com/LovekeshAnand/epsilon-ide) | Local AI coding engine that routes each prompt to a 1.5B, 7B or 33B model; six-agent pipeline | **30–80 tok/s fully offline** on a laptop GPU |
@@ -25,6 +37,7 @@ Lately: **AI infrastructure**, meaning local inference, LLM memory and agent pip
 
 <details>
 <summary><b>More builds</b></summary>
+<br />
 
 - [**ServiceFlow**](https://serviceflow-five.vercel.app): feedback platform with REST, JWT and MongoDB
 - [**AgentOS**](https://github.com/LovekeshAnand/AgentOS): local agents for Windows and Android
@@ -35,31 +48,27 @@ Lately: **AI infrastructure**, meaning local inference, LLM memory and agent pip
 
 </details>
 
----
+<hr />
 
 ### 🛠️ Stack
 
 **Backend**
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,postgres,mongodb,prisma,redis&theme=light" />
-</p>
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,postgres,mongodb,prisma,redis&theme=light" alt="Backend stack" />
 
 **AI infrastructure**: llama.cpp · CUDA · PyTorch · RAG · KV-cache · agents · Whisper · local inference
-<p>
-  <img src="https://skillicons.dev/icons?i=python,pytorch&theme=light" />
-</p>
+
+<img src="https://skillicons.dev/icons?i=python,pytorch&theme=light" alt="AI stack" />
 
 **Cloud & DevOps**
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,docker,nginx,jenkins,linux,git&theme=light" />
-</p>
+
+<img src="https://skillicons.dev/icons?i=aws,docker,nginx,jenkins,linux,git&theme=light" alt="Cloud and DevOps stack" />
 
 **Interfaces**
-<p>
-  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind&theme=light" />
-</p>
 
----
+<img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind&theme=light" alt="Interface stack" />
+
+<hr />
 
 ### ✍️ Field notes
 
@@ -67,15 +76,11 @@ Lately: **AI infrastructure**, meaning local inference, LLM memory and agent pip
 - [What If an AI Could Build Its Own Index?](https://medium.com/@lovekeshanand6/what-if-an-ai-could-build-its-own-index-4c3dd5821907)
 - [Building My First Real Staging Environment](https://medium.com/@lovekeshanand6/building-my-first-real-staging-environment-and-everything-that-went-wrong-ef3ca5b77eac)
 
----
+<hr />
 
 ### 📈 Activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=LovekeshAnand&show_icons=true&hide_border=true&title_color=1f3fff&icon_color=1f3fff&text_color=0b1130&bg_color=f7f8fb" />
-  <img height="165" src="https://streak-stats.demolab.com?user=LovekeshAnand&hide_border=true&background=f7f8fb&ring=1f3fff&fire=1f3fff&currStreakLabel=1f3fff&sideLabels=0b1130&dates=586080&currStreakNum=0b1130&sideNums=0b1130" />
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=1f3fff&height=6&section=footer" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=LovekeshAnand&show_icons=true&hide_border=true&title_color=1f3fff&icon_color=1f3fff&text_color=0b1130&bg_color=f7f8fb" alt="GitHub stats" />
+  <img height="165" src="https://streak-stats.demolab.com?user=LovekeshAnand&hide_border=true&background=f7f8fb&ring=1f3fff&fire=1f3fff&currStreakLabel=1f3fff&sideLabels=0b1130&dates=586080&currStreakNum=0b1130&sideNums=0b1130" alt="GitHub streak" />
 </p>
