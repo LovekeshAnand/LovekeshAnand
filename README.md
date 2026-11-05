@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=1f3fff&height=180&section=header&text=Research.%20Design.%20Build.&fontSize=46&fontColor=ffffff&fontAlignY=42&desc=Lovekesh%20Anand%20%C2%B7%20Backend%20Engineer%20%C2%B7%20AI%20Infrastructure&descSize=16&descAlignY=68" alt="Research. Design. Build." />
-</p>
+
 
 <p align="center">
   <a href="https://lovekesh-builds.vercel.app"><img src="https://img.shields.io/badge/Portfolio-lovekesh--builds.vercel.app-1f3fff?style=flat-square" alt="Portfolio" /></a>
