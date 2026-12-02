@@ -16,7 +16,7 @@ A **backend engineer** from New Delhi who researches and designs the system firs
 Lately: **AI infrastructure**, meaning local inference, LLM memory and agent pipelines.
 
 - 🏆 **7+ hackathons, 4 podiums**, including **1st at Automate India @ Microsoft**
-- 💼 IT Intern at **EaseInfra**: AWS EC2/VPC, OpenVPN, PM2, Jenkins CI/CD, production debugging
+- 💼 Junior Software Developer at **AAFM India**
 - 🎓 B.Tech CSE, MDU, Class of 2027
 - 📫 **Open to backend and AI infrastructure roles.** I reply within a day.
 
